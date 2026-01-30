@@ -1,0 +1,10 @@
+.venv/
+env/
+venv/
+data/
+__pycache__/
+.DS_Store
+.env
+*.bin
+*.pt
+*.onnx
